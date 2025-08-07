@@ -1,0 +1,109 @@
+Title: Social Media Sentiment Analysis System (Real-time, Multi-platform, AI/ML-powered)
+
+Objective:
+Build a real-time sentiment analysis system for social media posts using deep learning (LSTM) and NLP techniques. The application should fetch live data from Twitter API, process it using a trained LSTM model, and display insights on a modern, attractive React frontend. The frontend and backend must be developed in separate folders.
+
+Project Folder Structure:
+social-media-sentiment-analysis/
+├── backend/     # Python backend
+└── frontend/    # React frontend (standalone)
+
+===========================
+Backend (Python - Flask or FastAPI)
+===========================
+
+- Use Flask or FastAPI to build the backend.
+- Train and save an LSTM-based sentiment analysis model using TensorFlow/Keras.
+- Preprocess text: clean, tokenize, remove stopwords, pad sequences.
+- Load and use the saved LSTM model (.h5 format) to make predictions.
+- Use multiple datasets to train the model (e.g., Sentiment140, Kaggle Twitter Sentiment, airline dataset, Reddit comments).
+- Integrate Twitter API v2 to fetch live tweets based on a keyword or hashtag.
+
+Required API Endpoints:
+1. POST /predict
+   - Accepts raw text
+   - Returns sentiment prediction: positive, neutral, or negative
+
+2. GET /tweets
+   - Fetches recent tweets based on keyword
+   - Analyzes each tweet
+   - Returns array of tweet text + sentiment + timestamp
+
+3. GET /stats
+   - Returns summary statistics: count, percentage of each sentiment
+
+Other Backend Requirements:
+- Enable CORS for frontend communication.
+- Create utility functions for preprocessing and model inference.
+- Use in-memory storage or a lightweight database (optional) to store tweet metadata and sentiment.
+- Maintain a clean structure: app.py, model/, utils/, data/
+
+===========================
+Frontend (React - separate folder)
+===========================
+
+- Use Create React App or Vite to bootstrap the frontend.
+- Build an interactive, responsive UI using Tailwind CSS or Material UI.
+- Use Axios to communicate with backend APIs.
+- Include the following pages/components:
+
+Pages:
+1. Home Page
+2. Dashboard Page
+3. About Page
+
+Components:
+- Navbar
+- Real-time tweet feed (cards or list)
+- Pie Chart or Bar Chart for sentiment distribution
+- Search bar for custom keyword
+- Custom sentiment analyzer (text input + result)
+- Filters by date/time
+- Statistics summary block (total tweets, positive, negative, neutral)
+
+State Management:
+- Use Context API or Redux Toolkit for managing state
+
+Additional Frontend Requirements:
+- Implement loading indicators and error handling
+- Ensure mobile responsiveness
+- Use modular structure: src/components/, src/pages/, etc.
+- Include light/dark mode toggle
+
+===========================
+Datasets to Include for Model Training
+===========================
+
+Use multiple datasets to improve model performance and accuracy:
+- Sentiment140 dataset
+- Kaggle Twitter US Airline Sentiment dataset
+- Twitter Sentiment Analysis dataset (Stanford)
+- Reddit comments dataset
+- YouTube comments dataset
+
+===========================
+Technologies to Use
+===========================
+
+Frontend:
+- React
+- Axios
+- Chart.js or Recharts
+- Tailwind CSS or Material UI
+
+Backend:
+- Python
+- Flask or FastAPI
+- TensorFlow/Keras
+- Tweepy (Twitter API integration)
+
+ML/NLP:
+- LSTM
+- Text Preprocessing (Tokenizer, Padding, Cleaning)
+- NLTK or spaCy for tokenization/stopwords
+
+APIs:
+- Twitter API v2
+
+Goal:
+Create a professional, scalable, and visually appealing full-stack web app capable of analyzing live social media sentiment in real time, with a modern and user-friendly frontend and a robust, well-structured backend.
