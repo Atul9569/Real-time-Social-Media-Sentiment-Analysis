@@ -163,14 +163,3 @@ Thumbs.db
 ## 👤 Author
 
 **Manmohan Mishra**
-
-
-
-
-```
-
----
-
-✅ **You're ready to go!**
-Just copy the above and save it as a file called `README.md` in your project's root directory (`SentimentStream/`), and it'll display perfectly on GitHub. Let me know if you want help generating `requirements.txt` or a starter `.gitignore`.
-```
